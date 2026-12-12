@@ -1,5 +1,9 @@
 # Laravel Go WhatsApp
 
+[![Release](https://img.shields.io/github/v/release/jeffersongoncalves/laravel-go-whatsapp?style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-whatsapp/releases)
+[![Tests](https://img.shields.io/github/actions/workflow/status/jeffersongoncalves/laravel-go-whatsapp/tests.yml?branch=main&label=tests&style=flat-square)](https://github.com/jeffersongoncalves/laravel-go-whatsapp/actions/workflows/tests.yml)
+[![License](https://img.shields.io/github/license/jeffersongoncalves/laravel-go-whatsapp?style=flat-square)](LICENSE.md)
+
 WhatsApp messages from a [Laravel for Go](https://go.laravel.com) app through the [Evolution API](https://doc.evolution-api.com), and sign-in codes sent there: the code is hashed in the session, expires, works once, and sends are rate limited.
 
 It replaces [wallacemartinss/filament-whatsapp-conector](https://github.com/wallacemartinss/filament-whatsapp-conector) (the Evolution API client) and the code logic of [jeffersongoncalves/filament-multifactor-whatsapp](https://github.com/jeffersongoncalves/filament-multifactor-whatsapp).
